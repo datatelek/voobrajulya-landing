@@ -31,6 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./gallery.css" />
   <style>
     :root {
       --font-body: 'Nunito', sans-serif;
@@ -145,6 +146,18 @@
 
       <!-- INFO CARD VEGAS -->
       <div class="hero-visual">
+        <!-- Hero photo grid -->
+        <div class="hero-photo-grid" style="margin-bottom:var(--space-4);">
+          <div class="hero-photo-main">
+            <img src="./imgs/photo_20.jpg" alt="Ребёнок в машинке в салоне" loading="eager" />
+          </div>
+          <div class="hero-photo-thumb">
+            <img src="./imgs/photo_15.jpg" alt="Модельная стрижка мальчика" loading="lazy" />
+          </div>
+          <div class="hero-photo-thumb">
+            <img src="./imgs/photo_10.jpg" alt="Девочка с шариками Воображули" loading="lazy" />
+          </div>
+        </div>
         <div style="background:var(--color-surface);border:2px solid var(--color-accent);border-radius:var(--radius-xl);overflow:hidden;box-shadow:var(--shadow-lg);">
           <div style="background:linear-gradient(135deg,#d97706,#f59e0b,#fbbf24);padding:var(--space-8);color:white;position:relative;overflow:hidden;">
             <div style="position:absolute;right:-10px;top:-10px;font-size:100px;opacity:0.15;">🎰</div>
@@ -371,6 +384,54 @@
     </div>
   </div>
 </section>
+
+<!-- GALLERY VEGAS -->
+<section class="section" id="gallery" aria-labelledby="vegas-gallery-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="section-label">Фотогалерея</div>
+      <h2 class="section-title" id="vegas-gallery-title">Наши работы</h2>
+      <p class="section-subtitle">Реальные фото: дети, машинки, мастера за работой.</p>
+    </div>
+    <div class="photo-gallery reveal">
+      <div class="gallery-item featured" data-img="./imgs/photo_20.jpg">
+        <img src="./imgs/photo_20.jpg" alt="Ребёнок в машинке" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_15.jpg">
+        <img src="./imgs/photo_15.jpg" alt="Модельная стрижка мальчика" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_10.jpg">
+        <img src="./imgs/photo_10.jpg" alt="Девочка с шариками" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_16.jpg">
+        <img src="./imgs/photo_16.jpg" alt="Стрижка дети" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_18.jpg">
+        <img src="./imgs/photo_18.jpg" alt="В салоне" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_19.jpg">
+        <img src="./imgs/photo_19.jpg" alt="Детская парикмахерская" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_21.jpg">
+        <img src="./imgs/photo_21.jpg" alt="Стрижка" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_22.jpg">
+        <img src="./imgs/photo_22.jpg" alt="Дети в салоне" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_23.jpg">
+        <img src="./imgs/photo_23.jpg" alt="Шикарная стрижка" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox-overlay" id="lightbox" role="dialog" aria-modal="true" aria-label="Фотогалерея">
+  <button class="lightbox-close" id="lbClose" aria-label="Закрыть">×</button>
+  <button class="lightbox-nav lightbox-prev" id="lbPrev" aria-label="Предыдущее">‹</button>
+  <img class="lightbox-img" id="lbImg" src="" alt="" />
+  <button class="lightbox-nav lightbox-next" id="lbNext" aria-label="Следующее">›</button>
+</div>
 
 <!-- PROMO WEDNESDAY -->
 <section style="padding-block:var(--space-4);" aria-label="Акция среда">

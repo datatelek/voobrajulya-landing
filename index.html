@@ -12,6 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./gallery.css" />
   <style>
     :root { --font-body: 'Nunito', sans-serif; --font-display: 'Nunito', sans-serif; }
   </style>
@@ -115,56 +116,21 @@
       </div>
 
       <div class="hero-visual">
-        <div class="salon-cards-stack">
-          <!-- УЛЕЙ -->
-          <a href="./ulei.html" class="salon-card" style="text-decoration:none;">
-            <div class="salon-card-header">
-              <div class="salon-card-icon ulei">🐝</div>
-              <span class="salon-card-badge badge-ulei">СВАО</span>
-            </div>
-            <div class="salon-card-body">
-              <div class="salon-card-name">Улей</div>
-              <div class="salon-card-addr">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                Алтуфьевское ш., 24 к1, цокольный эт.
-              </div>
-              <div class="salon-card-meta">
-                <span class="meta-chip">м. Отрадное</span>
-                <span class="meta-chip highlight">Открыто</span>
-              </div>
-            </div>
-            <div class="salon-card-footer">
-              <div class="salon-card-price">Стрижка от <strong>890 ₽</strong></div>
-              <span class="btn btn-primary btn-sm">Записаться</span>
-            </div>
-          </a>
-
-          <!-- ВЕГАС -->
-          <a href="./vegas.html" class="salon-card" style="text-decoration:none;">
-            <div class="salon-card-header">
-              <div class="salon-card-icon vegas">🎰</div>
-              <span class="salon-card-badge badge-vegas">Юг</span>
-            </div>
-            <div class="salon-card-body">
-              <div class="salon-card-name">Вегас</div>
-              <div class="salon-card-addr">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                МКАД 24 км, ТРЦ Vegas, 2 этаж
-              </div>
-              <div class="salon-card-meta">
-                <span class="meta-chip">м. Домодедовская</span>
-                <span class="meta-chip highlight">Открыто</span>
-              </div>
-            </div>
-            <div class="salon-card-footer">
-              <div class="salon-card-price">Стрижка от <strong>890 ₽</strong></div>
-              <span class="btn btn-accent btn-sm">Записаться</span>
-            </div>
-          </a>
+        <!-- Hero photo grid with real photos -->
+        <div class="hero-photo-grid">
+          <div class="hero-photo-main">
+            <img src="./imgs/photo_1.jpg" alt="Мастер Воображули делает стрижку ребёнку в машинке" loading="eager" />
+          </div>
+          <div class="hero-photo-thumb">
+            <img src="./imgs/photo_5.jpg" alt="Красивая причёска девочки в Воображуле" loading="lazy" />
+          </div>
+          <div class="hero-photo-thumb">
+            <img src="./imgs/photo_20.jpg" alt="Ребёнок сидит в машинке в детской парикмахерской" loading="lazy" />
+          </div>
         </div>
 
         <!-- Quick promo -->
-        <div style="background:var(--color-primary-light);border-radius:var(--radius-xl);padding:var(--space-5) var(--space-6);display:flex;gap:var(--space-3);align-items:center;">
+        <div style="background:var(--color-primary-light);border-radius:var(--radius-xl);padding:var(--space-5) var(--space-6);display:flex;gap:var(--space-3);align-items:center;margin-top:var(--space-4);">
           <span style="font-size:32px;flex-shrink:0;">🎁</span>
           <div>
             <div style="font-weight:800;font-size:var(--text-sm);">Первая стрижка — с фото и локоном</div>
@@ -360,6 +326,69 @@
     </div>
   </div>
 </section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="section-label">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+        Фотогалерея
+      </div>
+      <h2 class="section-title" id="gallery-title">Наши работы</h2>
+      <p class="section-subtitle">Реальные фото из наших салонов — дети, маштера, стрижки и причёски.</p>
+    </div>
+    <div class="photo-gallery reveal">
+      <div class="gallery-item featured" data-img="./imgs/photo_1.jpg">
+        <img src="./imgs/photo_1.jpg" alt="Мастер делает стрижку ребёнку" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_20.jpg">
+        <img src="./imgs/photo_20.jpg" alt="Ребёнок в машинке Воображули" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_5.jpg">
+        <img src="./imgs/photo_5.jpg" alt="Причёска для девочки" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_4.jpg">
+        <img src="./imgs/photo_4.jpg" alt="Мастер делает причёску девочке" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_10.jpg">
+        <img src="./imgs/photo_10.jpg" alt="Девочка с шариками Воображули" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_15.jpg">
+        <img src="./imgs/photo_15.jpg" alt="Модельная стрижка мальчика" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_6.jpg">
+        <img src="./imgs/photo_6.jpg" alt="В салоне Воображули" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_7.jpg">
+        <img src="./imgs/photo_7.jpg" alt="Детская стрижка" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_8.jpg">
+        <img src="./imgs/photo_8.jpg" alt="Стрижка в детской парикмахерской" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_11.jpg">
+        <img src="./imgs/photo_11.jpg" alt="Интерьер салона" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/photo_12.jpg">
+        <img src="./imgs/photo_12.jpg" alt="Дети в воображуле" loading="lazy" />
+      </div>
+      <div class="gallery-item" data-img="./imgs/hairstyles.jpg">
+        <img src="./imgs/hairstyles.jpg" alt="Причёски в Воображуле" loading="lazy" />
+      </div>
+    </div>
+    <div style="margin-top:var(--space-8);text-align:center;">
+      <a href="https://msk.voobrajulya.ru" class="btn btn-cta" target="_blank" rel="noopener noreferrer">Записаться — 2 минуты</a>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox-overlay" id="lightbox" role="dialog" aria-modal="true" aria-label="Фотогалерея">
+  <button class="lightbox-close" id="lbClose" aria-label="Закрыть">×</button>
+  <button class="lightbox-nav lightbox-prev" id="lbPrev" aria-label="Предыдущее">‹</button>
+  <img class="lightbox-img" id="lbImg" src="" alt="" />
+  <button class="lightbox-nav lightbox-next" id="lbNext" aria-label="Следующее">›</button>
+</div>
 
 <!-- PRICES -->
 <section class="section" id="prices" aria-labelledby="prices-title">

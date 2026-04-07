@@ -82,6 +82,45 @@ function getUtmParams() {
   return result;
 }
 
+// ===== LIGHTBOX =====
+(function () {
+  const overlay = document.getElementById('lightbox');
+  if (!overlay) return;
+  const img = document.getElementById('lbImg');
+  const closeBtn = document.getElementById('lbClose');
+  const prevBtn = document.getElementById('lbPrev');
+  const nextBtn = document.getElementById('lbNext');
+  const items = Array.from(document.querySelectorAll('.gallery-item[data-img]'));
+  let current = 0;
+
+  function open(idx) {
+    current = idx;
+    img.src = items[idx].dataset.img;
+    img.alt = items[idx].querySelector('img')?.alt || '';
+    overlay.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+  function close() {
+    overlay.classList.remove('active');
+    document.body.style.overflow = '';
+    img.src = '';
+  }
+  function prev() { open((current - 1 + items.length) % items.length); }
+  function next() { open((current + 1) % items.length); }
+
+  items.forEach((el, i) => el.addEventListener('click', () => open(i)));
+  closeBtn?.addEventListener('click', close);
+  prevBtn?.addEventListener('click', prev);
+  nextBtn?.addEventListener('click', next);
+  overlay.addEventListener('click', e => { if (e.target === overlay) close(); });
+  document.addEventListener('keydown', e => {
+    if (!overlay.classList.contains('active')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') prev();
+    if (e.key === 'ArrowRight') next();
+  });
+})();
+
 // Append UTM to all yclients links
 document.querySelectorAll('a[href*="yclients.com"]').forEach(link => {
   const utms = getUtmParams();
